@@ -1,0 +1,166 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 20px;
+    background: #e2e6e9;
+    color: #111;
+    font-family: Arial, sans-serif;
+}
+.noprint {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 0 20px;
+    font-size: 14px;
+}
+.noprint button {
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 4px;
+    background: #126fa6;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+.noprint a {
+    color: #164f73;
+}
+.noprint :focus-visible {
+    outline: 2px solid #111;
+    outline-offset: 4px;
+}
+.panggilan-preview {
+    width: 210mm;
+    max-width: 100%;
+    margin: 0 auto;
+}
+.panggilan-letter {
+    width: 210mm;
+    height: 296.8mm;
+    padding: 20mm 22mm;
+    background: white;
+    box-shadow: 0 3px 18px #0002;
+    transform-origin: top left;
+    font-size: 11pt;
+    line-height: 1.4;
+}
+.panggilan-sheet-content {
+    display: flow-root;
+}
+.panggilan-letter header {
+    text-align: center;
+    margin-bottom: 9mm;
+}
+.panggilan-letter h1 {
+    margin: 0 0 2mm;
+    font-size: 13pt;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.panggilan-letter header p {
+    margin: 0;
+}
+.panggilan-content {
+    overflow-wrap: anywhere;
+}
+.panggilan-content p {
+    margin: 0 0 3.5mm;
+    text-align: justify;
+}
+.panggilan-fields {
+    margin: 0 0 5mm;
+}
+.panggilan-fields > div {
+    display: grid;
+    grid-template-columns: 37mm minmax(0, 1fr);
+    margin-bottom: 1.5mm;
+}
+.panggilan-fields dt {
+    position: relative;
+    padding-right: 4mm;
+}
+.panggilan-fields dt::after {
+    content: ':';
+    position: absolute;
+    right: 2mm;
+}
+.panggilan-fields dd {
+    margin: 0;
+    min-width: 0;
+}
+.panggilan-recipient {
+    margin-bottom: 5mm;
+}
+.panggilan-recipient p {
+    text-align: left;
+    margin-bottom: 1.5mm;
+}
+.panggilan-recipient .panggilan-fields {
+    margin-bottom: 0;
+}
+.panggilan-absence-date {
+    font-weight: 700;
+}
+.panggilan-signature {
+    break-inside: avoid;
+    margin-top: 6mm;
+}
+.panggilan-signature p {
+    text-align: left;
+}
+.panggilan-signature .panggilan-signer {
+    margin-top: 18mm;
+}
+.panggilan-signer::first-line {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+.panggilan-content .panggilan-cc {
+    margin-top: 5mm;
+    font-size: 9pt;
+    text-align: left;
+}
+.panggilan-archive {
+    margin: 0 0 5mm;
+    font-size: 9pt;
+    font-weight: 700;
+    text-align: center;
+}
+@page {
+    size: A4 portrait;
+    margin: 0;
+}
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+}
+@media print {
+    html,
+    body {
+        width: 210mm;
+        margin: 0;
+        padding: 0;
+        background: #fff;
+    }
+    .noprint {
+        display: none;
+    }
+    .panggilan-preview {
+        width: 210mm;
+        max-width: none;
+        height: auto !important;
+        margin: 0;
+    }
+    .panggilan-letter {
+        margin: 0;
+        box-shadow: none;
+        transform: none !important;
+        break-inside: avoid;
+    }
+}

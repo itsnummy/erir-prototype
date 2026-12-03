@@ -1,0 +1,154 @@
+.panggilan-request-panel {
+    max-width: 960px;
+    padding: 16px 18px;
+}
+.panggilan-request-panel h3 {
+    margin-bottom: 8px;
+    padding-bottom: 8px;
+    font-size: 16px;
+}
+.panggilan-form-intro {
+    margin: 0 0 12px;
+    color: #526776;
+    font-size: 12px;
+    line-height: 1.45;
+}
+#panggilan-request {
+    gap: 10px 16px;
+    align-items: start;
+}
+#panggilan-request label {
+    gap: 4px;
+    font-size: 12px;
+    min-width: 0;
+}
+#panggilan-request input,
+#panggilan-request textarea,
+#panggilan-request button,
+.panggilan-readonly-range {
+    min-height: 34px;
+    padding: 7px 9px;
+    font-size: 12px;
+}
+#panggilan-request textarea {
+    min-height: 66px;
+}
+#panggilan-request input[type='file'] {
+    padding: 5px;
+}
+#panggilan-request small {
+    color: #526776;
+    font-size: 11px;
+    font-weight: normal;
+    line-height: 1.4;
+}
+#panggilan-request .employee-search .inline {
+    padding: 0;
+    gap: 8px;
+    flex-wrap: nowrap;
+}
+#panggilan-request .employee-search .inline input {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+}
+#panggilan-request .employee-search .inline button {
+    flex-shrink: 0;
+}
+#panggilan-request [data-search-status]:empty {
+    display: none;
+}
+#panggilan-request [data-search-status] {
+    margin: 5px 0 0;
+    font-size: 12px;
+}
+#panggilan-request .employee-search .scroll {
+    margin-top: 6px;
+}
+#panggilan-request .employee-search .scroll[hidden] {
+    display: none;
+}
+.panggilan-period-field > label {
+    margin-bottom: 4px;
+}
+#panggilan-range-toggle {
+    width: 100%;
+    justify-content: flex-start;
+    white-space: normal;
+    text-align: left;
+}
+.panggilan-readonly-range {
+    display: block;
+    border: 1px solid #b8cbd8;
+    border-radius: 5px;
+    background: #eff3f6;
+    color: #566877;
+}
+#panggilan-range {
+    margin-top: 7px;
+    padding: 10px;
+    border: 1px solid #cbdbe4;
+    border-radius: 5px;
+    background: #f8fbfd;
+}
+#panggilan-range .inline {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 8px;
+    padding: 0;
+}
+#panggilan-range .inline input {
+    width: 100%;
+    min-width: 0;
+}
+#panggilan-range-apply {
+    grid-column: 1 / -1;
+    justify-self: end;
+}
+#panggilan-range-error {
+    margin: 5px 0 0;
+    color: #a12c26;
+    font-size: 12px;
+}
+#panggilan-range-error:empty {
+    display: none;
+}
+.panggilan-existing-files {
+    display: grid;
+    gap: 6px;
+    font-size: 12px;
+    color: #2f4a61;
+}
+.panggilan-form-help {
+    font-size: 12px;
+    line-height: 1.45;
+}
+.panggilan-form-help summary {
+    cursor: pointer;
+    padding: 4px 0;
+    color: #234b63;
+}
+.panggilan-form-help p {
+    margin: 7px 0 0;
+    color: #526776;
+}
+#panggilan-request .actions {
+    margin: 0;
+    padding-top: 4px;
+}
+#panggilan-history {
+    max-width: 960px;
+}
+@media (max-width: 700px) {
+    .panggilan-request-panel {
+        padding: 14px;
+    }
+    #panggilan-request {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+    }
+    #panggilan-request input,
+    #panggilan-request button {
+        min-height: 40px;
+    }
+}

@@ -1,0 +1,182 @@
+.panggilan-verification-panel,
+.panggilan-process-panel {
+    max-width: 960px;
+}
+.panggilan-verification-panel {
+    padding: 16px 18px;
+}
+.panggilan-verification-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 14px;
+}
+.panggilan-verification-header h3 {
+    margin: 0 0 8px;
+    padding: 0;
+    border: 0;
+    font-size: 16px;
+}
+.panggilan-verification-status {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+.panggilan-verification-status small,
+.panggilan-verification-meta small {
+    font-size: 11px;
+    color: #526776;
+}
+.panggilan-verification-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+    text-align: right;
+}
+.panggilan-verification-meta .btn {
+    padding: 6px 10px;
+    font-size: 12px;
+}
+.panggilan-verification-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 16px;
+    align-items: start;
+}
+.panggilan-verification-fields {
+    margin: 0;
+    border: 1px solid #cbdbe4;
+    font-size: 12px;
+    line-height: 1.45;
+}
+.panggilan-verification-fields > div {
+    display: grid;
+    grid-template-columns: minmax(105px, 40%) minmax(0, 1fr);
+    border-bottom: 1px solid #dce6ed;
+}
+.panggilan-verification-fields > div:last-child {
+    border-bottom: 0;
+}
+.panggilan-verification-fields dt {
+    padding: 8px 10px;
+    background: #f1f6fb;
+    color: #2f4a61;
+    font-weight: 600;
+}
+.panggilan-verification-fields dd {
+    margin: 0;
+    padding: 8px 10px;
+    overflow-wrap: anywhere;
+    min-width: 0;
+}
+.panggilan-verification-support {
+    min-width: 0;
+    display: grid;
+    gap: 12px;
+}
+.panggilan-evidence {
+    border: 1px solid #cbdbe4;
+    border-left: 3px solid #147bb6;
+    padding: 10px 12px;
+}
+.panggilan-evidence h4,
+.panggilan-request-description h4 {
+    font-size: 12px;
+    margin: 0 0 8px;
+    color: #2f4a61;
+}
+.panggilan-evidence ul {
+    margin: 0;
+    padding-left: 18px;
+}
+.panggilan-evidence li {
+    padding: 3px 0;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+.panggilan-evidence p {
+    margin: 0;
+    font-size: 12px;
+}
+.panggilan-evidence-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.panggilan-evidence-buttons .btn {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.panggilan-request-description p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+.panggilan-verification-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 16px;
+}
+.panggilan-verification-actions form {
+    margin: 0;
+}
+.panggilan-verification-actions .btn,
+.panggilan-verification-actions button {
+    min-height: 36px;
+    padding: 8px 12px;
+    font-size: 12px;
+}
+.panggilan-verification-note {
+    margin: 8px 0 0;
+    color: #526776;
+    font-size: 11px;
+    line-height: 1.5;
+}
+.delivery-file-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 6px;
+}
+.delivery-file-time {
+    display: block;
+    margin-top: 6px;
+}
+@media (max-width: 700px) {
+    .panggilan-verification-panel {
+        padding: 14px;
+    }
+    .panggilan-verification-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+    .panggilan-verification-support {
+        display: contents;
+    }
+    .panggilan-evidence {
+        order: -1;
+    }
+    .panggilan-verification-header {
+        gap: 10px;
+    }
+    .panggilan-verification-header h3 {
+        font-size: 15px;
+    }
+    .panggilan-verification-meta {
+        max-width: 45%;
+    }
+    .panggilan-verification-actions button,
+    .panggilan-verification-actions .btn {
+        min-height: 40px;
+        white-space: normal;
+    }
+}

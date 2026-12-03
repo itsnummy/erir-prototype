@@ -1,0 +1,375 @@
+.panggilan-worklist {
+    min-width: 0;
+}
+.panggilan-worklist button,
+.panggilan-worklist .btn {
+    min-height: 44px;
+    white-space: normal;
+    text-align: center;
+}
+.attendance-banner {
+    background: #fff4ca;
+    border: 1px solid #e5bf53;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 18px;
+    color: #634b0c;
+    font-size: 13px;
+    line-height: 1.6;
+}
+.attendance-banner p {
+    margin: 0 0 12px;
+}
+.attendance-banner .pill {
+    margin-right: 8px;
+}
+.worklist-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 14px;
+}
+.worklist-filters label {
+    flex: 1 1 150px;
+    min-width: 0;
+}
+.worklist-filters label:first-of-type {
+    flex: 2 1 220px;
+}
+.worklist-filters .actions {
+    display: flex;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    flex: 0 0 auto;
+}
+.worklist-panel {
+    padding: 0;
+    overflow: visible;
+}
+.worklist-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 16px;
+}
+.worklist-panel .worklist-result-heading {
+    margin: 0;
+    padding: 21px;
+    border-bottom: 1px solid #e8edf1;
+}
+.worklist-tabs {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    padding: 0;
+}
+.worklist-tabs a {
+    margin: 0;
+    font-weight: normal;
+    font-size: 12px;
+    padding: 9px 11px;
+    border-radius: 24px;
+    background: #eef4f8;
+    border-color: transparent;
+}
+.worklist-tabs a.active {
+    background: #147bb6;
+    color: #fff;
+    font-weight: bold;
+}
+.worklist-toolbar .recap-toolbar {
+    margin: 0;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+.worklist-toolbar .recap-toolbar button,
+.worklist-toolbar summary {
+    padding: 9px 10px;
+}
+.worklist-toolbar .recap-options {
+    z-index: 5;
+    max-height: 420px;
+    overflow-y: auto;
+}
+.worklist-toolbar .recap-options strong {
+    display: block;
+    margin: 12px 0 6px;
+}
+.worklist-toolbar .recap-options label {
+    min-height: 44px;
+}
+.worklist-table {
+    table-layout: fixed;
+    min-width: 930px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+.worklist-table th,
+.worklist-table td {
+    padding: 12px 8px;
+    overflow-wrap: anywhere;
+    white-space: normal;
+}
+.worklist-table .needs-action {
+    background: #fffaf0;
+}
+.worklist-table small {
+    display: block;
+    font-size: 11px;
+    line-height: 1.5;
+    margin-top: 4px;
+}
+.worklist-table .pill {
+    white-space: normal;
+    line-height: 1.5;
+    font-weight: bold;
+    font-size: 11px;
+}
+.worklist-table .level-badge {
+    background: #edf3f8;
+    color: #354e60;
+    font-weight: normal;
+    font-size: 10px;
+    padding: 5px 4px;
+    overflow-wrap: normal;
+}
+.worklist-table .hrd-note {
+    margin-top: 6px;
+    font-size: 10px;
+}
+.worklist-table .status-blue {
+    background: #dbeeff;
+    color: #155d89;
+}
+.worklist-actions {
+    position: sticky;
+    right: 0;
+    background: #fff;
+    z-index: 1;
+}
+.panggilan-worklist .worklist-actions button,
+.panggilan-worklist .worklist-actions .btn {
+    width: fit-content;
+    max-width: 100%;
+    min-height: 32px;
+    display: flex;
+    margin: 0 auto 6px;
+    font-size: 12px;
+    padding: 6px 10px;
+}
+.deadline-late > strong {
+    color: #a12c26;
+}
+.deadline-soon > strong {
+    color: #8b5100;
+}
+.worklist-footnote {
+    padding: 16px;
+    margin: 0;
+    border-top: 1px solid #dce6ed;
+    color: #526776;
+    font-size: 12px;
+    line-height: 1.6;
+}
+.worklist-table.expanded-recap {
+    table-layout: auto;
+    min-width: 2600px;
+}
+.expanded-recap th,
+.expanded-recap td {
+    min-width: 130px;
+}
+.attendance-dialog {
+    width: 680px;
+    max-width: calc(100% - 24px);
+    max-height: 90vh;
+    padding: 0;
+    border: 1px solid #cbdbe4;
+    border-radius: 12px;
+    color: #183044;
+}
+.attendance-dialog .attendance-form {
+    display: flex;
+    flex-direction: column;
+    max-height: calc(90vh - 2px);
+    max-height: calc(90dvh - 2px);
+}
+.attendance-dialog header,
+.attendance-dialog footer {
+    flex-shrink: 0;
+}
+.attendance-dialog .attendance-body {
+    overflow-y: auto;
+    min-height: 0;
+}
+.attendance-dialog::backdrop {
+    background: #183044b8;
+}
+.attendance-dialog header {
+    padding: 22px;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 16px;
+    border-bottom: 1px solid #dce6ed;
+}
+.attendance-dialog header h3 {
+    margin: 0 0 8px;
+    font-size: 22px;
+}
+.attendance-dialog header p {
+    margin: 0;
+    color: #526776;
+}
+.attendance-dialog [data-close] {
+    min-width: 40px;
+}
+.attendance-dialog header button {
+    font-size: 22px;
+}
+.attendance-body {
+    padding: 22px;
+}
+.attendance-facts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    background: #f1f6fb;
+    border-radius: 8px;
+    padding: 18px;
+    margin: 0 0 24px;
+}
+.attendance-facts dt {
+    color: #526776;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+.attendance-facts dd {
+    margin: 0;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+.attendance-dialog fieldset {
+    border: 0;
+    margin: 0 0 20px;
+    padding: 0;
+    min-width: 0;
+}
+.attendance-dialog legend {
+    font-weight: bold;
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+.attendance-dialog label {
+    display: block;
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+.attendance-dialog .attendance-choice {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #b3cad9;
+    border-radius: 8px;
+    padding: 14px;
+    font-weight: normal;
+    font-size: 15px;
+    cursor: pointer;
+}
+.attendance-choice:has(input:checked) {
+    outline: 2px solid #147bb6;
+    background: #eef8ff;
+}
+.attendance-dialog input[type='radio'] {
+    width: 20px;
+    height: 20px;
+    margin: 0;
+}
+.attendance-dialog footer {
+    margin: 0;
+    padding: 16px 22px;
+    display: flex;
+    justify-content: end;
+    gap: 12px;
+    border-top: 1px solid #dce6ed;
+    background: #f8fbfd;
+}
+@media (min-width: 1280px) {
+    .worklist-table {
+        min-width: 0;
+        width: 100%;
+    }
+}
+@media (max-width: 700px) {
+    .worklist-toolbar {
+        padding: 12px;
+    }
+    .worklist-toolbar form {
+        width: 100%;
+    }
+    .worklist-toolbar .recap-options {
+        position: absolute;
+        left: 0;
+        right: auto;
+        max-width: calc(100vw - 64px);
+    }
+    .attendance-dialog header,
+    .attendance-body {
+        padding: 16px;
+    }
+    .attendance-facts {
+        grid-template-columns: 1fr;
+    }
+    .attendance-dialog footer {
+        flex-wrap: wrap;
+    }
+    .attendance-dialog footer button {
+        flex: 1;
+    }
+    .worklist-filters label,
+    .worklist-filters label:first-of-type {
+        flex-basis: 100%;
+    }
+}
+
+.worklist-toolbar .request-tabs {
+    margin: 0;
+}
+.panggilan-worklist .request-tabs .btn {
+    min-height: 36px;
+}
+
+.worklist-panel > #recapForm .report-toolbar {
+    padding: 16px;
+    margin: 0;
+}
+.panggilan-worklist .report-toolbar-actions button {
+    min-height: 40px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+.panggilan-worklist .report-toolbar .recap-picker > summary {
+    min-height: 40px;
+    white-space: nowrap;
+}
+@media (max-width: 700px) {
+    .worklist-panel > #recapForm .report-toolbar {
+        padding: 12px;
+    }
+}
+
+.worklist-table th.worklist-actions {
+    background: #b7e3f6;
+}
+.worklist-table tbody tr:nth-child(even):not(.needs-action) .worklist-actions {
+    background: #f8fbfd;
+}
+.worklist-table tbody tr.needs-action .worklist-actions {
+    background: #fffaf0;
+}

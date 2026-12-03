@@ -1,0 +1,14 @@
+/tests/
+/anti-slop/
+/storage/qa/
+/storage/backups/*
+!/storage/backups/.htaccess
+/storage/pemanggilan/*
+!/storage/pemanggilan/.htaccess
+/uploads/*
+!/uploads/.htaccess
+/storage/sess_*
+/docs/*.json
+/docs/~$*
+/database/insert_data_2025.sql
+.env
